@@ -11,10 +11,10 @@ pricing: 基本は無料。有料プランは パワー（月2,799円）・マ�
 freePlan: 基本機能の多くを無料で使える（使える量に上限あり）。
 canDo: [複数サイトでの情報収集・比較, メールの確認と返信案（承認後に送信）, Google カレンダーの予定整理, 旅行・買い物の比較と手続きの補助, ブラウザ操作・フォーム入力, アプリを閉じた後も作業を継続]
 strengths: [ふつうの文章で作業を頼める, 無料から試せる, Instagram など Meta のサービスとのつながり]
-weaknesses: [便利に使うほど個人情報を渡すことになる, ログインや支払いで途中で止まることがある, 共有リンクのプライバシー問題が報告された（2026年10月）]
-checkedAt: 2026-10-27
+weaknesses: [便利に使うほど個人情報を渡すことになる, ログインや支払いで途中で止まることがある, 共有リンクのプライバシー問題が報告された（2026年10月。Meta は修正して再開したと説明）]
+checkedAt: 2026-11-30
 tags: [AIエージェント, Meta]
-related: [articles/personal-ai-agents, news/2026-10-muse-japan, learning/day009, glossary/ai-agent]
+related: [articles/personal-ai-agents, articles/combining-ai, learning/day010, glossary/connector, news/2026-10-muse-japan, learning/day009, glossary/ai-agent]
 sources:
   - type: official
     title: Meta「Muse」日本での提供開始
@@ -30,7 +30,7 @@ sources:
 
 ## 調べて分かったこと
 
-くわしくは記事 [MetaのAIエージェント「Muse」とは？](/articles/personal-ai-agents/) にまとめています。
+くわしくは記事 [MetaのAIエージェント「Muse」とは？](/articles/personal-ai-agents/)（Day 9）と、[複数のAIを組み合わせて使う](/articles/combining-ai/)（Day 10）にまとめています。
 
 :::official[Meta の発表より]
 - 2026年9月8日に米国で発表、**10月23日に日本で提供開始**（北米以外で初めて）
@@ -38,10 +38,14 @@ sources:
 - 中では Meta の [LLM](/glossary/llm/)「Muse Spark」が動いている
 :::
 
+:::point[外部サービスとの連携（2026年11月30日時点）]
+[コネクター](/glossary/connector/) で外部サービスとつなげます。日本では Gmail・Google カレンダー・Instagram・Trip.com・Agoda・Klook などに加え、**マネーフォワード ME**（10月26日開始・見るだけの連携）が使えます。メルカリ・チケットぴあは「連携を進めている」段階です。
+:::
+
 :::warning[使うときの注意]
 - 最初は、情報収集や比較など **失敗しても困らない作業** から
 - 支払い・メール送信・個人情報を使う操作は慎重に。AIに与える権限は最小限に（[最小権限](/glossary/least-privilege/)）
-- 2026年10月、会話の **共有リンクが第三者に見つけられる問題** が報道され、共有機能が一時停止された（[ニュース](/news/2026-10-muse-japan/)）
+- 2026年10月、会話の **共有リンクが第三者に見つけられる問題** が報道され、共有機能が一時停止された。Meta は修正して10月22日ごろに再開したと説明している（[ニュース](/news/2026-10-muse-japan/)）
 :::
 
 :::point[同じ名前に注意]
