@@ -13,7 +13,7 @@ GitHub Pages で公開しています： https://mizukiaoich.github.io/ai-study/
 
 ## 1. ローカルで動かす
 
-必要なもの: [Node.js](https://nodejs.org/) 22.12 以上
+必要なもの: [Node.js](https://nodejs.org/) 22.23.4 以上（22系の最新版がおすすめ）
 
 ```bash
 npm install      # 最初の1回だけ。必要な部品をダウンロード

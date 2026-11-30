@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
+          # 22.x の最新の修正版（セキュリティパッチ）を毎回使う
+          check-latest: true
           cache: npm
       - id: pages
         uses: actions/configure-pages@v6
