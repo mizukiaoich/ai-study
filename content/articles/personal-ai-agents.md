@@ -6,7 +6,7 @@ topic: AIエージェント比較
 date: 2026-10-27
 summary: 2026年10月23日に日本で使えるようになった Meta の「Muse」について、できること・料金・メリットとリスク・人気の実態・プライバシー・似たAIエージェントとの比較をまとめました。
 tags: [Muse, Meta, AIエージェント, 比較, プライバシー]
-related: [learning/day009, tools/muse, news/2026-10-muse-japan, glossary/ai-agent, glossary/prompt-injection, glossary/least-privilege, glossary/retention-rate, tools/claude, tools/chatgpt, tools/gemini]
+related: [learning/day009, learning/day010, articles/combining-ai, tools/muse, news/2026-10-muse-japan, glossary/ai-agent, glossary/prompt-injection, glossary/least-privilege, glossary/retention-rate, tools/claude, tools/chatgpt, tools/gemini]
 sources:
   - type: ai
     title: メンバーが ChatGPT に調べてもらった「MetaのAI『Muse』徹底解説」（materials/day009/）
@@ -28,6 +28,12 @@ sources:
   - type: other
     title: 共有リンクの問題と共有機能の停止の報道
     url: https://www.unite.ai/meta-suspends-muse-chat-sharing-after-researchers-find-links-in-public-dns/
+  - type: official
+    title: マネーフォワード「『マネーフォワード ME』、Muse と連携開始」（2026年10月26日）
+    url: https://corp.moneyforward.com/news/release/service/20261026-mf-press-2/
+  - type: other
+    title: Meta が Muse の共有機能を再開したという報道（The Next Web）
+    url: https://thenextweb.com/news/meta-muse-sharing-back-on-dns-leak
   - type: other
     title: OpenAI dots についての解説（Forbes）
     url: https://www.forbes.com/sites/ronschmelzer/2026/10/05/what-are-openai-dots-and-do-you-need-them/
@@ -54,7 +60,13 @@ sources:
 | 専用の仮想環境「Secure VM」と、外部アクセスを管理する「Sentinel」 | ✅ Meta の発表・解説記事で確認 |
 | 会話をAIの学習に使わない設定がある | ✅ 確認 |
 | **学習への利用が「初期状態で有効」** | ❓ 設定で止められることは確認できたが、**最初の状態がどうなっているかは確認できなかった** |
-| メルカリ・マネーフォワード ME・チケットぴあとの連携 | ✅「連携を進めている」段階（まだ使えるとは書かれていない） |
+| メルカリ・マネーフォワード ME・チケットぴあとの連携 | ✅「連携を進めている」段階（まだ使えるとは書かれていない）→ **11/30追記**：マネーフォワード ME は10月26日に連携開始 |
+
+:::point[その後の動き（2026年11月30日追記）]
+- **マネーフォワード ME との連携が始まった**（2026年10月26日、マネーフォワードの発表）。入出金や資産のデータをもとに相談できるが、売買や振込はできない「見るだけ」の連携。
+- **共有機能は再開された**：Meta によると、問題は作業の成果物（アーティファクト）のリンクの作りにあり、修正したうえで10月22日ごろに共有を再開した。古いリンクは使えなくなっている（Meta の説明で、修正を第三者が確認したかは分からない）。
+- ほかのAIとの組み合わせ方は、[Day 10](/learning/day010/) の記事 [複数のAIを組み合わせて使う](/articles/combining-ai/) にまとめた。
+:::
 
 ## 1. Muse とは
 
@@ -211,7 +223,7 @@ Muse の話題性は落ち着く可能性がある一方、**AIエージェン�
 :::
 
 :::warning[実際に起きた問題（2026年10月の報道）]
-- **共有リンクの問題**：会話を共有したときのアドレスが、インターネット上の公開記録（DNS）から見つけられる作りになっていた。セキュリティ会社が約6,800件の共有リンクを見つけ、会議の予定・融資の申し込み・会社の内部資料などが見られる例を確認した。Meta は **共有機能を一時停止** した。
+- **共有リンクの問題**：会話を共有したときのアドレスが、インターネット上の公開記録（DNS）から見つけられる作りになっていた。セキュリティ会社が約6,800件の共有リンクを見つけ、会議の予定・融資の申し込み・会社の内部資料などが見られる例を確認した。Meta は **共有機能を一時停止** した。（**11/30追記**：Meta は修正して10月22日ごろに再開したと説明している）
 - 第三者のテストでは、購入手続きの途中で止まった例や、作った資料に間違った数字が入っていた例も報告されている。
 :::
 

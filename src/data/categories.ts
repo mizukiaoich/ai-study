@@ -26,7 +26,7 @@ export const CATEGORIES: Record<CategoryId, MenuItem> = {
   use: {
     num: '02', id: 'use', title: 'AIを使ってみる', short: '使う', path: '/use/', icon: '🖐️', color: '#16a34a',
     description: '実際にAIを触ってみた記録。最初の一歩から、少し慣れてきたらやってみたいことまで。',
-    topics: ['初めてAIを使う', 'AIへの質問方法', 'プロンプトの基本', '文章を作ってもらう', '要約してもらう', '翻訳してもらう', '画像を作る', 'ファイルを読ませる', 'Web検索を使う', '音声を扱う', '動画を作る'],
+    topics: ['初めてAIを使う', 'AIの組み合わせ', 'AIへの質問方法', 'プロンプトの基本', '文章を作ってもらう', '要約してもらう', '翻訳してもらう', '画像を作る', 'ファイルを読ませる', 'Web検索を使う', '音声を扱う', '動画を作る'],
   },
   compare: {
     num: '03', id: 'compare', title: 'AIを比較する', short: '比較', path: '/compare/', icon: '⚖️', color: '#ea580c',

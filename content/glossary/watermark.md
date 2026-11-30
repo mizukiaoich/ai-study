@@ -7,7 +7,7 @@ short: "AIで作ったものだと分かるようにするための、しるし�
 category: 社会・ルール
 date: 2026-10-08
 tags: []
-related: [glossary/deepfake, glossary/copyright-training-data, learning/day005]
+related: [learning/day010, glossary/deepfake, glossary/copyright-training-data, learning/day005]
 sources:
   - type: discord
     title: Day 5 でメンバーが作った用語集（materials/day005/）
@@ -23,4 +23,15 @@ sources:
 
 :::point
 [ディープフェイク](/glossary/deepfake/) 対策として期待されていますが、加工で消えてしまうこともあり、まだ完全ではないと言われています。
+:::
+
+## このサイトで見つけた実例
+
+:::tried[Day 10 の資料に入っていた]
+[Day 10](/learning/day010/) でメンバーから受け取ったPDFの中を調べたところ、**C2PA（Content Credentials）** の情報が入っていて、「**ChatGPT（OpenAI）で作られた、AI生成のファイル**」と記録されていました。見た目では分からなくても、ファイルの中にしるしが残っていた例です。
+:::
+
+:::point
+- C2PA の情報は、対応しているツールやWebサイトで確認できます。
+- ただし、スクリーンショットを撮ったり、別の形式に変換したりすると、しるしが消えることがあります。「しるしがない＝人が作った」とは言えません。
 :::
